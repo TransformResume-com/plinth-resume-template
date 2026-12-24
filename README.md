@@ -10,6 +10,14 @@
 
 A one-page A4 resume for civil and structural engineers in Australia and the Gulf. A projects delivered table at the centre shows value, role and year for each job, with a chartership and registration line above it and site experience bullets below. Dark umber and sandstone on white, no photo, easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for civil and structural engineers in Australia and the Gulf.
+
+## Keywords
+
+Plinth resume template, Plinth resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
